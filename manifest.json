@@ -1,3 +1,1 @@
-{
-  "accounts": []
-}
+{"accounts":[{"id":"acc_2b631bc957097745","name":"社区","sources":[{"type":"http","url":"https://gh-proxy.com/https://raw.githubusercontent.com/ASH-Prime/ashby-cloud/main/accounts/acc_2b631bc957097745.json"}]}]}
